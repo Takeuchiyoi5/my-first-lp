@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CAFÉ MORI | 森の中の、静かな一杯</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,500&family=Noto+Serif+JP:wght@400;500;700&family=Shippori+Mincho:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="header" id="header">
+  <nav class="nav container">
+    <a href="#hero" class="logo">CAFÉ <span>MORI</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="メニューを開く">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#hero" class="nav-link active">ホーム</a></li>
+      <li><a href="#concept" class="nav-link">コンセプト</a></li>
+      <li><a href="#menu" class="nav-link">メニュー</a></li>
+      <li><a href="#access" class="nav-link">アクセス</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section id="hero" class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-leaves">
+      <span class="leaf leaf-1"></span>
+      <span class="leaf leaf-2"></span>
+      <span class="leaf leaf-3"></span>
+    </div>
+    <div class="hero-content container">
+      <p class="hero-eyebrow">Since 2015 &mdash; Forest Coffee Roastery</p>
+      <h1 class="hero-title">森の中の、<br>静かな一杯を。</h1>
+      <p class="hero-desc">木漏れ日と焙煎の香りに包まれる、<br class="br-mobile">小さなコーヒーショップ「CAFÉ MORI」へようこそ。</p>
+      <div class="hero-actions">
+        <a href="#menu" class="btn btn-primary">メニューを見る</a>
+        <a href="#access" class="btn btn-outline">アクセス</a>
+      </div>
+    </div>
+    <a href="#concept" class="scroll-cue" aria-label="下にスクロール">
+      <span class="scroll-cue-line"></span>
+      <span class="scroll-cue-text">SCROLL</span>
+    </a>
+  </section>
+
+  <section id="concept" class="concept">
+    <div class="container concept-grid">
+      <div class="concept-visual" aria-hidden="true">
+        <div class="concept-circle"></div>
+        <div class="concept-cup">
+          <div class="cup-body"></div>
+          <div class="cup-handle"></div>
+          <div class="cup-steam s1"></div>
+          <div class="cup-steam s2"></div>
+          <div class="cup-steam s3"></div>
+        </div>
+      </div>
+      <div class="concept-text">
+        <p class="section-eyebrow">CONCEPT</p>
+        <h2 class="section-title">静けさを、豆から淹れる。</h2>
+        <p class="concept-body">
+          CAFÉ MORIは、日々の喧騒からほんの少し離れて、<br>
+          自分だけの時間を過ごせる場所でありたいと考えています。<br><br>
+          厳選したシングルオリジンの豆を、その日の気分に合わせて浅煎りから深煎りまで。<br>
+          一杯ずつハンドドリップで丁寧に淹れる時間そのものを、どうぞゆっくりお楽しみください。
+        </p>
+        <ul class="concept-points">
+          <li><span class="point-num">01</span>自家焙煎の豆を使用</li>
+          <li><span class="point-num">02</span>一杯ずつハンドドリップ</li>
+          <li><span class="point-num">03</span>森を望むテラス席</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="menu">
+    <div class="container">
+      <p class="section-eyebrow center">MENU</p>
+      <h2 class="section-title center">おすすめメニュー</h2>
+      <p class="section-sub center">季節ごとに入れ替わる、森をイメージしたメニューの数々。</p>
+
+      <div class="menu-tabs">
+        <button class="menu-tab active" data-tab="drink">Drink</button>
+        <button class="menu-tab" data-tab="food">Food</button>
+      </div>
+
+      <div class="menu-panel active" id="panel-drink">
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <div class="menu-icon">☕</div>
+            <h3 class="menu-name">森のブレンド</h3>
+            <p class="menu-desc">木の実のような甘い香りとコクが特徴の、当店定番ブレンド。</p>
+            <p class="menu-price">¥550</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🍮</div>
+            <h3 class="menu-name">カフェ・オ・レ</h3>
+            <p class="menu-desc">深煎り豆と自家製ミルクフォームが溶け合う、まろやかな一杯。</p>
+            <p class="menu-price">¥600</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🧊</div>
+            <h3 class="menu-name">水出しアイスコーヒー</h3>
+            <p class="menu-desc">8時間じっくり抽出した、雑味のないすっきりとした味わい。</p>
+            <p class="menu-price">¥580</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🍵</div>
+            <h3 class="menu-name">ほうじ茶ラテ</h3>
+            <p class="menu-desc">香ばしいほうじ茶と豆乳を合わせた、優しい甘さの一杯。</p>
+            <p class="menu-price">¥620</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🍫</div>
+            <h3 class="menu-name">森のショコラモカ</h3>
+            <p class="menu-desc">ビターなカカオとエスプレッソが織りなす、大人の味わい。</p>
+            <p class="menu-price">¥650</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🥛</div>
+            <h3 class="menu-name">季節のフルーツソーダ</h3>
+            <p class="menu-desc">その時期にしか味わえない、旬のフルーツを使った爽やかな一杯。</p>
+            <p class="menu-price">¥680</p>
+          </article>
+
+        </div>
+      </div>
+
+      <div class="menu-panel" id="panel-food">
+        <div class="menu-grid">
+
+          <article class="menu-card">
+            <div class="menu-icon">🥐</div>
+            <h3 class="menu-name">自家製クロワッサン</h3>
+            <p class="menu-desc">毎朝店内で焼き上げる、バターの香り豊かなクロワッサン。</p>
+            <p class="menu-price">¥380</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🍰</div>
+            <h3 class="menu-name">森のベイクドチーズケーキ</h3>
+            <p class="menu-desc">濃厚でありながら後味すっきりの、店主こだわりのチーズケーキ。</p>
+            <p class="menu-price">¥520</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🥪</div>
+            <h3 class="menu-name">森のサンドイッチプレート</h3>
+            <p class="menu-desc">季節野菜と燻製チキンをたっぷり挟んだ、食べ応えのある一皿。</p>
+            <p class="menu-price">¥980</p>
+          </article>
+
+          <article class="menu-card">
+            <div class="menu-icon">🍪</div>
+            <h3 class="menu-name">アーモンドクッキー</h3>
+            <p class="menu-desc">コーヒーとの相性抜群、香ばしいアーモンドの焼き菓子。</p>
+            <p class="menu-price">¥280</p>
+          </article>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="access" class="access">
+    <div class="container access-grid">
+      <div class="access-info">
+        <p class="section-eyebrow">ACCESS</p>
+        <h2 class="section-title">アクセス情報</h2>
+
+        <dl class="info-list">
+          <div class="info-row">
+            <dt>住所</dt>
+            <dd>〒150-0001<br>東京都渋谷区神宮前 3-3-3 森ビル 1F</dd>
+          </div>
+          <div class="info-row">
+            <dt>営業時間</dt>
+            <dd>8:00 &ndash; 19:00（L.O. 18:30）</dd>
+          </div>
+          <div class="info-row">
+            <dt>定休日</dt>
+            <dd>毎週火曜日</dd>
+          </div>
+          <div class="info-row">
+            <dt>電話</dt>
+            <dd>03-1234-5678</dd>
+          </div>
+          <div class="info-row">
+            <dt>アクセス</dt>
+            <dd>「表参道」駅 A2出口より徒歩5分</dd>
+          </div>
+        </dl>
+
+        <a href="#hero" class="btn btn-primary btn-top" id="backToTop">ページトップへ戻る</a>
+      </div>
+
+      <div class="access-map" aria-hidden="true">
+        <div class="map-frame">
+          <div class="map-grid"></div>
+          <div class="map-pin">
+            <span class="pin-dot"></span>
+            <span class="pin-pulse"></span>
+          </div>
+          <p class="map-label">CAFÉ MORI</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p class="footer-logo">CAFÉ <span>MORI</span></p>
+    <p class="footer-copy">&copy; 2026 CAFÉ MORI. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
