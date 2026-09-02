@@ -69,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ---- Scroll reveal animation ---- */
   const revealTargets = document.querySelectorAll(
-    '.concept-text, .concept-visual, .menu-card, .access-info, .access-map'
+    '.concept-text, .concept-visual, .menu-card, .access-info, .access-map, .contact-text, .contact-form'
   );
   revealTargets.forEach((el) => el.classList.add('reveal'));
 
@@ -86,4 +86,77 @@ document.addEventListener('DOMContentLoaded', () => {
   );
 
   revealTargets.forEach((el) => observer.observe(el));
+
+  /* ---- Contact form validation ---- */
+  const contactForm = document.getElementById('contactForm');
+
+  if (contactForm) {
+    const nameInput = document.getElementById('name');
+    const emailInput = document.getElementById('email');
+    const messageInput = document.getElementById('message');
+
+    const errors = {
+      name: document.getElementById('nameError'),
+      email: document.getElementById('emailError'),
+      message: document.getElementById('messageError'),
+    };
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    const setError = (input, errorEl, msg) => {
+      input.classList.toggle('invalid', Boolean(msg));
+      errorEl.textContent = msg;
+    };
+
+    const validateName = () => {
+      const value = nameInput.value.trim();
+      if (!value) {
+        setError(nameInput, errors.name, 'お名前を入力してください。');
+        return false;
+      }
+      setError(nameInput, errors.name, '');
+      return true;
+    };
+
+    const validateEmail = () => {
+      const value = emailInput.value.trim();
+      if (!value) {
+        setError(emailInput, errors.email, 'メールアドレスを入力してください。');
+        return false;
+      }
+      if (!emailPattern.test(value)) {
+        setError(emailInput, errors.email, 'メールアドレスの形式が正しくありません。');
+        return false;
+      }
+      setError(emailInput, errors.email, '');
+      return true;
+    };
+
+    const validateMessage = () => {
+      const value = messageInput.value.trim();
+      if (!value) {
+        setError(messageInput, errors.message, 'お問い合わせ内容を入力してください。');
+        return false;
+      }
+      setError(messageInput, errors.message, '');
+      return true;
+    };
+
+    nameInput.addEventListener('blur', validateName);
+    emailInput.addEventListener('blur', validateEmail);
+    messageInput.addEventListener('blur', validateMessage);
+
+    contactForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+
+      const isNameValid = validateName();
+      const isEmailValid = validateEmail();
+      const isMessageValid = validateMessage();
+
+      if (isNameValid && isEmailValid && isMessageValid) {
+        alert('送信しました');
+        contactForm.reset();
+      }
+    });
+  }
 });
