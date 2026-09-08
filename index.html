@@ -24,6 +24,8 @@
       <li><a href="#concept" class="nav-link">コンセプト</a></li>
       <li><a href="#menu" class="nav-link">メニュー</a></li>
       <li><a href="#access" class="nav-link">アクセス</a></li>
+      <li><a href="#contact" class="nav-link">お問い合わせ</a></li>
+      <li><a href="#profile" class="nav-link">自己紹介</a></li>
     </ul>
   </nav>
 </header>
@@ -219,6 +221,71 @@
           </div>
           <p class="map-label">CAFÉ MORI</p>
         </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="container contact-grid">
+      <div class="contact-text">
+        <p class="section-eyebrow">CONTACT</p>
+        <h2 class="section-title">お問い合わせ</h2>
+        <p class="section-sub">ご予約やご質問など、お気軽にお問い合わせください。</p>
+      </div>
+
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-group">
+          <label for="name">お名前</label>
+          <input type="text" id="name" name="name" placeholder="山田 太郎">
+          <p class="form-error" id="nameError"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="email">メールアドレス</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com">
+          <p class="form-error" id="emailError"></p>
+        </div>
+
+        <div class="form-group">
+          <label for="message">お問い合わせ内容</label>
+          <textarea id="message" name="message" rows="6" placeholder="お問い合わせ内容をご記入ください"></textarea>
+          <p class="form-error" id="messageError"></p>
+        </div>
+
+        <button type="submit" class="btn btn-primary form-submit">送信する</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- 自己紹介セクション -->
+  <section id="profile" class="profile">
+    <div class="container profile-grid">
+      <!-- プロフィール画像（プレースホルダー） -->
+      <div class="profile-photo" aria-hidden="true"></div>
+      <div class="profile-text">
+        <p class="section-eyebrow">PROFILE</p>
+        <h2 class="section-title">自己紹介</h2>
+        <p class="profile-name">森田 陽菜（もりた はるな）</p>
+        <p class="profile-body">
+          コーヒーと森が好きが高じて、このお店を営んでいます。<br>
+          お客様一人ひとりに、静かでほっとするひとときを届けたいという思いで、<br>
+          毎日一杯ずつ丁寧にコーヒーを淹れています。
+        </p>
+
+        <!-- スキル一覧 -->
+        <ul class="profile-skills">
+          <li class="profile-tag">ハンドドリップ</li>
+          <li class="profile-tag">自家焙煎</li>
+          <li class="profile-tag">ラテアート</li>
+        </ul>
+
+        <!-- 趣味・興味 -->
+        <p class="profile-sub-label">趣味・興味</p>
+        <ul class="profile-hobbies">
+          <li>森歩き・キャンプ</li>
+          <li>陶芸（自家製カップ作り）</li>
+          <li>珈琲豆の産地めぐり</li>
+        </ul>
       </div>
     </div>
   </section>

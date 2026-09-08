@@ -542,6 +542,85 @@ section {
 }
 
 /* ==========================================================================
+   Profile Section（自己紹介）
+   ========================================================================== */
+
+.profile {
+  background: var(--color-bg);
+}
+
+.profile-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* プロフィール画像のプレースホルダー（円形の枠のみ） */
+.profile-photo {
+  width: 260px;
+  height: 260px;
+  margin: 0 auto;
+  border-radius: 50%;
+  background: linear-gradient(160deg, var(--color-accent-soft), var(--color-brown));
+  border: 1px dashed rgba(107, 74, 52, 0.3);
+}
+
+.profile-name {
+  font-family: var(--font-serif-jp);
+  font-weight: 600;
+  color: var(--color-brown-dark);
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.profile-body {
+  color: rgba(43, 36, 29, 0.75);
+  margin-bottom: 32px;
+}
+
+.profile-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 32px;
+}
+
+.profile-tag {
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--color-line);
+  font-size: 0.85rem;
+  color: var(--color-brown-dark);
+  background: var(--color-cream);
+}
+
+.profile-sub-label {
+  font-family: var(--font-serif-jp);
+  font-weight: 600;
+  color: var(--color-brown-dark);
+  margin-bottom: 12px;
+}
+
+.profile-hobbies li {
+  position: relative;
+  padding-left: 20px;
+  color: rgba(43, 36, 29, 0.75);
+  margin-bottom: 8px;
+}
+
+.profile-hobbies li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.6em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--color-accent);
+}
+
+/* ==========================================================================
    Menu Section
    ========================================================================== */
 
@@ -745,6 +824,84 @@ section {
 }
 
 /* ==========================================================================
+   Contact Section
+   ========================================================================== */
+
+.contact {
+  background: var(--color-bg-alt);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 80px;
+  align-items: flex-start;
+}
+
+.contact-text .section-sub {
+  margin-bottom: 0;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group label {
+  font-family: var(--font-serif-jp);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--color-brown-dark);
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 15px 20px;
+  font-family: var(--font-body-jp);
+  font-size: 0.95rem;
+  color: var(--color-dark);
+  background: var(--color-cream);
+  border: 1px solid var(--color-line);
+  border-radius: 12px;
+  transition: var(--transition);
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--color-accent);
+  box-shadow: 0 0 0 3px rgba(169, 116, 82, 0.15);
+}
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+  border-color: #b3453a;
+}
+
+.form-error {
+  min-height: 1.2em;
+  font-size: 0.82rem;
+  color: #b3453a;
+  letter-spacing: 0.02em;
+}
+
+.form-submit {
+  align-self: flex-start;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-body-jp);
+}
+
+/* ==========================================================================
    Footer
    ========================================================================== */
 
@@ -800,7 +957,9 @@ section {
 
 @media (max-width: 960px) {
   .concept-grid,
-  .access-grid {
+  .access-grid,
+  .contact-grid,
+  .profile-grid {
     grid-template-columns: 1fr;
   }
 
@@ -810,6 +969,23 @@ section {
 
   .menu-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+
+  .profile-grid {
+    text-align: center;
+  }
+
+  .profile-skills,
+  .profile-hobbies {
+    justify-content: center;
+  }
+
+  .profile-hobbies li {
+    padding-left: 0;
+  }
+
+  .profile-hobbies li::before {
+    display: none;
   }
 }
 
